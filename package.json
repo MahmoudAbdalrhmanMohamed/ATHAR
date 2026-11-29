@@ -12,7 +12,7 @@
     "typecheck": "vue-tsc --noEmit"
   },
   "dependencies": {
-    "resuxjs": "^1.2.1"
+    "resuxjs": "^1.4.2"
   },
   "devDependencies": {
     "@types/node": "^24.10.1",
