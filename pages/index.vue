@@ -256,6 +256,7 @@ const ld = [
     name: "بوكس التوفير 30 مل من أثر",
     description:
       "بوكس التوفير 30 مل: مجموعة من 6 روائح مسك مميزة في بوكس واحد.",
+    image: "https://athar-ivory.vercel.app/assets/logo.jpg",
     brand: { "@type": "Brand", name: "ATHAR PERFUME" },
     offers: {
       "@type": "Offer",
