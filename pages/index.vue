@@ -400,6 +400,12 @@ const site = "https://athar-ivory.vercel.app";
 useHead({
   title,
   htmlAttrs: { lang: "ar", dir: "rtl" },
+  meta: [
+    {
+      name: "google-site-verification",
+      content: "pNetRrrHcBTW9q0N_RYLs1viyo3bSdQAzoIRxm3bJ_4",
+    },
+  ],
   link: [
     {
       rel: "preload",
