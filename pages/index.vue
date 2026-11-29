@@ -223,13 +223,13 @@ const ld = [
   {
     "@context": "https://schema.org",
     "@type": "Store",
-    "@id": "https://athar-perfume.example/#store",
+    "@id": "https://athar-ivory.vercel.app/#store",
     name: "أثر للعطور",
     alternateName: "ATHAR PERFUME",
     slogan: "أَثَرٌ يَبقَى",
     description:
       "أثر للعطور: محل عطور في عزبة خيزة، عطور رجالي وحريمي وللجنسين وبوكس توفير 30 مل.",
-    url: "https://athar-perfume.example/",
+    url: "https://athar-ivory.vercel.app/",
     telephone: "+201093448550",
     inLanguage: "ar",
     address: {
@@ -244,11 +244,11 @@ const ld = [
   {
     "@context": "https://schema.org",
     "@type": "WebSite",
-    "@id": "https://athar-perfume.example/#website",
-    url: "https://athar-perfume.example/",
+    "@id": "https://athar-ivory.vercel.app/#website",
+    url: "https://athar-ivory.vercel.app/",
     name: "أثر للعطور",
     inLanguage: "ar",
-    publisher: { "@id": "https://athar-perfume.example/#store" },
+    publisher: { "@id": "https://athar-ivory.vercel.app/#store" },
   },
   {
     "@context": "https://schema.org",
@@ -261,8 +261,8 @@ const ld = [
       "@type": "Offer",
       price: "770",
       priceCurrency: "EGP",
-      url: "https://athar-perfume.example/#box",
-      seller: { "@id": "https://athar-perfume.example/#store" },
+      url: "https://athar-ivory.vercel.app/#box",
+      seller: { "@id": "https://athar-ivory.vercel.app/#store" },
       priceSpecification: {
         "@type": "UnitPriceSpecification",
         price: "770",
@@ -371,7 +371,7 @@ const ld = [
         name: "عندكم عطور للجنسين؟",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "أيوه. إربا بيورا وباكارا روج 540 مناسبين للجنسين.",
+          text: "أيوه. عطر إربا بيورا وعطر باكارا روج 540 مناسبين للجنسين.",
         },
       },
       {
@@ -396,7 +396,7 @@ const ld = [
 const title = "أثر للعطور | ATHAR PERFUME - أَثَرٌ يَبقَى";
 const description =
   "أثر للعطور في عزبة خيزة: عطور رجالي وحريمي وللجنسين، وبوكس توفير 30 مل بـ 770 جنيه بدلاً من 1100. اطلب على واتساب 01093448550.";
-const site = "https://athar-perfume.example";
+const site = "https://athar-ivory.vercel.app";
 useHead({
   title,
   htmlAttrs: { lang: "ar", dir: "rtl" },

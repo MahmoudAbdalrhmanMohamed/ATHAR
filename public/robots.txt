@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://athar-perfume.example/sitemap.xml
+Sitemap: https://athar-ivory.vercel.app/sitemap.xml
