@@ -10,6 +10,9 @@ export default defineResuxConfig({
     head: {
       link: [
         { rel: "stylesheet", href: "/styles.css" }
+      ],
+      meta: [
+        { name: "twitter:image", content: "https://athar-ivory.vercel.app/assets/logo.jpg" }
       ]
     }
   },
