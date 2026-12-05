@@ -459,6 +459,8 @@ useSeoMeta({
   twitterCard: "summary",
   twitterTitle: title,
   twitterDescription: description,
+  twitterImage: site + "/assets/logo.jpg",
+  twitterImageAlt: "شعار أثر للعطور - ATHAR PERFUME",
 });
 </script>
 
