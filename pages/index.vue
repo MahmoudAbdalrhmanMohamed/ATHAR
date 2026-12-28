@@ -652,7 +652,7 @@ useSeoMeta({
         ><span class="credit"
           >معمول بواسطة
           <a
-            href="https://mahmoudabdalrhmanmohamed.github.io/Portfolio/"
+            href="https://mahmoud-abdelrahman.vercel.app/"
             target="_blank"
             rel="noopener"
             >محمود عبدالرحمن</a
